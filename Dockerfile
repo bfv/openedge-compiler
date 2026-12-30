@@ -37,7 +37,6 @@ LABEL maintainer="Bronco Oostermeyer <dev@bfv.io>"
 ENV JAVA_HOME=/opt/java/openjdk
 ENV DLC=/usr/dlc
 ENV WRKDIR=/usr/wrk
-ENV TERM=linux
 
 # ubuntu 24.04 has the user ubuntu as user 1000, which is not compatible with the openedge installation
 # this user is removed and replaced with a new user openedge with uid 1000
@@ -68,6 +67,11 @@ RUN mkdir -p /app/src && mkdir /artifacts && \
 COPY protocols /etc/protocols
 
 USER openedge
+
+# custom PROTERMCAP
+COPY protermcap /home/openedge/
+ENV PROTERMCAP=/home/openedge/protermcap
+ENV TERM=linux-132x40
 
 WORKDIR /app/src
 

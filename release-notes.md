@@ -2,6 +2,7 @@
 
 | tag | date | notes |
 |---|---|---|
+| 12.8.12-1 | 2026-10-27 | dynamically add latest PCT |
 | 12.8.11-1 | 2026-07-21 | re-introduced perl for signing .apl |
 | 12.8.9.1  | 2026-01-09 | bumped .NET to 10.0 |
 |           |            | `-T /usr/wrk` in startup.pf |
